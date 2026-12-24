@@ -1,0 +1,9 @@
+{
+  "api": {
+    "enableLogging": false,
+    "cooldown": 3
+  },
+  "tests": {
+    "hostForPortAndPathChecks": ""
+  }
+}
